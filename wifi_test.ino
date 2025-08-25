@@ -2,8 +2,8 @@
 #include <ESP8266HTTPClient.h>
 
 
-const char* ssid = "Web DS 2G";
-const char* password = "03726080";
+const char* ssid = "****";
+const char* password = "****";
 
 void setup() {
   Serial.begin(115200);
